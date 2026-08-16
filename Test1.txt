@@ -1,0 +1,2 @@
+vhs record > <name>.tape
+exit
